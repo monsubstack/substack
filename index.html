@@ -12,6 +12,8 @@
   main { max-width: 1100px; margin: auto; padding: 0 1.5rem 3rem; }
   figure { background: #fff; border: 1px solid #d1d9e0; border-radius: 8px; margin: 1.5rem 0; padding: 1rem; }
   figure img { width: 100%; height: auto; display: block; }
+  figure iframe { width: 100%; height: 75vh; min-height: 480px; border: 0; display: block; }
+  .plein-ecran { font-size: .9rem; }
   figcaption h2 { font-size: 1.2rem; margin: .8rem 0 .3rem; }
   figcaption p { margin: 0; color: #59636e; font-size: .95rem; }
   footer { text-align: center; color: #59636e; font-size: .85rem; padding: 2rem; }
@@ -24,11 +26,25 @@
   <p>Données et cartes accompagnant mes articles sur <a href="https://joelgagnon.substack.com">joelgagnon.substack.com</a>.</p>
 </header>
 <main>
-  <figure id="citoyens-par-elu">
-    <a href="visualisations/e2f6b1ae-eab9-4d4f-a805-48310bf82269.jpg"><img src="visualisations/e2f6b1ae-eab9-4d4f-a805-48310bf82269.jpg" alt="Carte choroplèthe du nombre de citoyens par élu municipal dans le Québec méridional"></a>
+  <figure id="citoyens-par-elu-interactive">
+    <iframe src="visualisations/carte_citoyens_par_elu.html" title="Carte interactive du nombre de citoyens par élu municipal au Québec" loading="lazy"></iframe>
+    <figcaption>
+      <h2>Carte interactive — citoyens par élu municipal</h2>
+      <p>Zoomez et survolez une municipalité pour voir ses données. <a class="plein-ecran" href="visualisations/carte_citoyens_par_elu.html">Ouvrir en plein écran</a></p>
+    </figcaption>
+  </figure>
+  <figure id="citoyens-par-elu-quebec">
+    <a href="visualisations/carte_citoyens_par_elu.png"><img src="visualisations/carte_citoyens_par_elu.png" alt="Carte choroplèthe du nombre de citoyens par élu municipal pour l'ensemble du Québec"></a>
+    <figcaption>
+      <h2>Nombre de citoyens par élu municipal — Québec</h2>
+      <p>Citoyens par élu (maire + conseillers), classes par quantiles. Gris : territoire sans conseil municipal ou sans donnée. Sources : MAMH, Répertoire des municipalités; MRNF, Découpages administratifs (CC-BY 4.0).</p>
+    </figcaption>
+  </figure>
+  <figure id="citoyens-par-elu-sud">
+    <a href="visualisations/carte_citoyens_par_elu_sud.png"><img src="visualisations/carte_citoyens_par_elu_sud.png" alt="Carte choroplèthe du nombre de citoyens par élu municipal dans le Québec méridional"></a>
     <figcaption>
       <h2>Nombre de citoyens par élu municipal — Québec méridional</h2>
-      <p>Citoyens par élu (maire + conseillers), classes par quantiles. Sources : MAMH, Répertoire des municipalités; MRNF, Découpages administratifs (CC-BY 4.0).</p>
+      <p>Vue rapprochée du sud de la province. Mêmes classes et mêmes sources.</p>
     </figcaption>
   </figure>
 </main>
